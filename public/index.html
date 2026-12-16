@@ -12,31 +12,31 @@
       <h1>🎤 多人音频连麦</h1>
       <div class="input-group">
         <label for="username">昵称</label>
-        <input type="text" id="username" placeholder="请输入昵称">
+        <input type="text" id="username" placeholder="请输入昵称" maxlength="24" autocomplete="off">
       </div>
       <div class="input-group">
         <label for="avatar-color">头像颜色</label>
         <div class="color-options">
-          <button class="color-btn" data-color="#FF6B6B" style="background: #FF6B6B"></button>
-          <button class="color-btn" data-color="#4ECDC4" style="background: #4ECDC4"></button>
-          <button class="color-btn" data-color="#45B7D1" style="background: #45B7D1"></button>
-          <button class="color-btn" data-color="#96CEB4" style="background: #96CEB4"></button>
-          <button class="color-btn" data-color="#FFEAA7" style="background: #FFEAA7"></button>
-          <button class="color-btn" data-color="#DDA0DD" style="background: #DDA0DD"></button>
+          <button type="button" class="color-btn" data-color="#FF6B6B" style="background: #FF6B6B" aria-label="珊瑚红"></button>
+          <button type="button" class="color-btn" data-color="#4ECDC4" style="background: #4ECDC4" aria-label="青绿色"></button>
+          <button type="button" class="color-btn" data-color="#45B7D1" style="background: #45B7D1" aria-label="天蓝色"></button>
+          <button type="button" class="color-btn" data-color="#96CEB4" style="background: #96CEB4" aria-label="薄荷绿"></button>
+          <button type="button" class="color-btn" data-color="#FFEAA7" style="background: #FFEAA7" aria-label="鹅黄色"></button>
+          <button type="button" class="color-btn" data-color="#DDA0DD" style="background: #DDA0DD" aria-label="淡紫色"></button>
         </div>
       </div>
       <div class="input-group">
         <label for="room-id">房间号</label>
-        <input type="text" id="room-id" placeholder="请输入房间号（默认自动生成）">
+        <input type="text" id="room-id" placeholder="请输入房间号（默认自动生成）" maxlength="32" autocomplete="off">
       </div>
-      <button id="join-btn" class="join-btn">加入房间</button>
+      <button type="button" id="join-btn" class="join-btn">加入房间</button>
     </div>
   </div>
 
   <div id="room" class="hidden">
     <div class="room-header">
       <h2>房间号: <span id="display-room-id"></span></h2>
-      <button id="leave-btn" class="leave-btn">离开房间</button>
+      <button type="button" id="leave-btn" class="leave-btn">离开房间</button>
     </div>
     <div class="room-content">
       <div class="participants-container">
@@ -48,7 +48,7 @@
         <div id="chat-messages" class="chat-messages"></div>
         <div class="chat-input-container">
           <input type="text" id="chat-input" placeholder="输入消息..." maxlength="500">
-          <button id="send-btn">发送</button>
+          <button type="button" id="send-btn">发送</button>
         </div>
       </div>
     </div>
